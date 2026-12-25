@@ -1,4 +1,4 @@
-"""One-line review of my 2026: gas, wallet popups, and testnet XP."""
+"""Write the 2026 life review entry."""
 
 from pathlib import Path
 
@@ -6,12 +6,10 @@ LINE = (
     "My 2026 review: I said gas to my AI, approved 400 wallet popups, "
     "and earned enough testnet XP to almost afford therapy."
 )
-
-
 OUTPUT = Path("/output/entry.txt")
 
 
-def main() -> None:
+def main():
     assert 1 <= len(LINE) <= 200
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(LINE, encoding="utf-8")
