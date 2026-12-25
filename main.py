@@ -12,7 +12,7 @@ OUTPUT = Path("/output/entry.txt")
 
 
 def main():
-    assert 1 <= len(LINE) <= 200
+    assert 1 <= len(LINE) <= 200, "Entry must be 1-200 characters."
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(LINE, encoding="utf-8")
 
