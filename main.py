@@ -1,4 +1,4 @@
-"""Write the 2026 life review entry."""
+"""Gas, wallet popups, and testnet XP: my 2026 life review."""
 
 from pathlib import Path
 
