@@ -1,5 +1,7 @@
 """Gas, wallet popups, and testnet XP: my 2026 life review."""
 
+# Deterministic, standard-library-only entry writer.
+
 from pathlib import Path
 
 LINE = (
